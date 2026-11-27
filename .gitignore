@@ -1,0 +1,5 @@
+# Dataset is not redistributed; download it from Kaggle into data/
+data/
+__pycache__/
+*.pyc
+.venv/

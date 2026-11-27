@@ -1,0 +1,26 @@
+train=462 val=99
+class weights: {'Chickenpox': 1.649999976158142, 'Measles': 2.059999942779541, 'Monkeypox': 0.6200000047683716, 'Normal': 0.7599999904632568}
+[head  1] train loss 1.294 acc 0.517 | val loss 1.138 acc 0.667 f1 0.604 (14s)  *saved*
+[head  2] train loss 1.068 acc 0.768 | val loss 1.006 acc 0.768 f1 0.700 (16s)  *saved*
+[head  3] train loss 0.915 acc 0.764 | val loss 0.925 acc 0.838 f1 0.776 (14s)  *saved*
+[finetune  1] train loss 0.793 acc 0.842 | val loss 0.681 acc 0.899 f1 0.872 (24s)  *saved*
+[finetune  2] train loss 0.606 acc 0.918 | val loss 0.653 acc 0.909 f1 0.885 (23s)  *saved*
+[finetune  3] train loss 0.598 acc 0.931 | val loss 0.652 acc 0.909 f1 0.881 (23s)
+[finetune  4] train loss 0.548 acc 0.957 | val loss 0.628 acc 0.939 f1 0.922 (23s)  *saved*
+[finetune  5] train loss 0.520 acc 0.981 | val loss 0.633 acc 0.929 f1 0.904 (23s)
+[finetune  6] train loss 0.521 acc 0.983 | val loss 0.611 acc 0.919 f1 0.907 (22s)
+[finetune  7] train loss 0.495 acc 0.983 | val loss 0.620 acc 0.919 f1 0.894 (22s)
+[finetune  8] train loss 0.472 acc 0.989 | val loss 0.611 acc 0.939 f1 0.922 (22s)
+[finetune  9] train loss 0.487 acc 0.983 | val loss 0.603 acc 0.919 f1 0.894 (23s)
+[finetune 10] train loss 0.480 acc 0.985 | val loss 0.607 acc 0.939 f1 0.916 (22s)
+[finetune 11] train loss 0.474 acc 0.994 | val loss 0.597 acc 0.929 f1 0.904 (23s)
+[finetune 12] train loss 0.477 acc 0.989 | val loss 0.608 acc 0.909 f1 0.885 (23s)
+[finetune 13] train loss 0.473 acc 0.996 | val loss 0.609 acc 0.919 f1 0.898 (23s)
+[finetune 14] train loss 0.463 acc 1.000 | val loss 0.596 acc 0.919 f1 0.894 (23s)
+[finetune 15] train loss 0.470 acc 0.989 | val loss 0.595 acc 0.929 f1 0.907 (22s)
+[finetune 16] train loss 0.462 acc 0.996 | val loss 0.594 acc 0.909 f1 0.882 (23s)
+[finetune 17] train loss 0.454 acc 0.996 | val loss 0.594 acc 0.919 f1 0.894 (23s)
+[finetune 18] train loss 0.458 acc 1.000 | val loss 0.595 acc 0.919 f1 0.891 (22s)
+[finetune 19] train loss 0.459 acc 1.000 | val loss 0.597 acc 0.909 f1 0.882 (22s)
+[finetune 20] train loss 0.462 acc 0.998 | val loss 0.598 acc 0.929 f1 0.907 (21s)
+best val macro-F1: 0.922
